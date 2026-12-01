@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for technology training courses at Radius Tech Academy.">
+    <title>Register | Radius Tech Academy</title>
+</head>
+<body>
+
+    <header>
+        <h1>Register at Radius Tech Academy</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Student Registration Form</h2>
+            <p>Complete the form below to register your interest in our training.</p>
+
+            <form action="/submit" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" name="fullname"
+                               minlength="3" maxlength="50" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone">
+                    </p>
+
+                    <p>
+                        <label for="start-date">Preferred Start Date:</label>
+                        <input type="date" id="start-date" name="start-date"
+                               min="2026-12-01" max="2027-12-31">
+                    </p>
+
+                    <p>
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" name="age"
+                               min="13" max="100">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Account Information</legend>
+
+                    <p>
+                        <label for="username">Username:</label>
+                        <input type="text" id="username" name="username"
+                               pattern="[A-Za-z0-9]{4,16}"
+                               title="Enter 4 to 16 letters or numbers."
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password"
+                               minlength="8" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Course Selection</legend>
+
+                    <p>Choose your preferred learning method:</p>
+
+                    <label>
+                        <input type="radio" name="learning-method"
+                               value="online" required>
+                        Online
+                    </label>
+
+                    <label>
+                        <input type="radio" name="learning-method"
+                               value="classroom">
+                        Classroom
+                    </label>
+
+                    <p>
+                        <label for="course">Select a Course:</label>
+                        <select id="course" name="course" required>
+                            <option value="" selected disabled>
+                                Choose a course
+                            </option>
+                            <option value="html">HTML</option><option value="css">CSS</option>
+                            <option value="javascript">JavaScript</option>
+                            <option value="python">Python</option>
+                            <option value="web-design">Web Design</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <p>
+                        <input type="checkbox" id="newsletter"
+                               name="newsletter" value="yes">
+                        <label for="newsletter">
+                            I would like to receive academy updates.
+                        </label>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="agreement"
+                               name="agreement" value="accepted" required>
+                        <label for="agreement">
+                            I agree to the registration terms.
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="message">Why do you want to join?</label>
+                        <textarea id="message" name="message"
+                                  rows="5" maxlength="300"></textarea>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Reset Form</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Search Our Academy</h2>
+
+            <form action="" method="get">
+                <label for="search">Search courses:</label>
+                <input type="text" id="search" name="q">
+                <button type="submit">Search</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contact: info@radiustechacademy.com</p>
+        <p>&copy; 2026 Radius Tech Academy. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
