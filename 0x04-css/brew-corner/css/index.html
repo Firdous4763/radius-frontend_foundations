@@ -1,21 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Brew-corner-café</title>
-
+    <link rel="stylesheet" href="tokens.css">
     <link rel="stylesheet" href="base.css">
     <link rel="stylesheet" href="components.css">
 </head>
 
 <body>
 
-    <header class="site-header">
-        <nav class="site-nav">
-            <a href="#" class="nav-link">Home</a>
-            <a href="#menu" class="nav-link">Menu</a>
-            <a href="#contact" class="nav-link">Contact</a>
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="nav__link">Home</a>
+            <a href="#menu" class="nav__link">Menu</a>
+            <a href="#contact" class="nav__link">Contact</a>
         </nav>
     </header>
 
@@ -23,29 +27,29 @@
 
         <!-- Hero banner -->
         <div class="hero">
-            <h1 id="welcome">Welcome to Brew Corner Café</h1>
+            <h1 class="header__title">Welcome to Brew Corner Café</h1>
         </div>
 
         <!-- Menu cards -->
-        <section id="menu">
+        <section class="specials" id="menu">
 
-            <div class="menu-card">
+            <div class=" card card--featured">
 
                 <!-- Avatar inside first card -->
                 <div class="avatar"></div>
 
-                <h2>Espresso</h2>
+                <h2  class="card__title">Espresso</h2>
                 <p>Rich and bold coffee made from freshly ground beans.</p>
 
             </div>
 
-            <div class="menu-card">
-                <h2>Cappuccino</h2>
+            <div class="  card">
+                <h2 class="card__title">Cappuccino</h2>
                 <p>A smooth blend of espresso, steamed milk and foam.</p>
             </div>
 
-            <div class="menu-card">
-                <h2>Fresh Pastries</h2>
+            <div class="card">
+                <h2 class="card__title">Fresh Pastries</h2>
                 <p>Enjoy delicious pastries baked fresh every day.</p>
             </div>
 
@@ -64,7 +68,7 @@
         </div>
 
         <section id="contact">
-            <h2>Contact Us</h2>
+            <h2 >Contact Us</h2>
             <p>Visit Brew Corner Café and enjoy your coffee!</p>
         </section>
 

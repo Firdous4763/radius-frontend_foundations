@@ -11,47 +11,46 @@
 }
 
 /* Menu cards */
-.menu-card {
-    background-color: #f5e6d3;
-    border: 2px solid rgb(139, 90, 43);
-    border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    padding: 20px;
-    margin-bottom: 20px;
+.card--featured {
+   
+    border: 2px solid var(--color-primary);
+
 }
 
-.menu-card h2 {
-    font-size: 1.5rem;
-    color: brown;
+.card__title {
+    font-size: 20px;
+    font-weight:700;
+    line-height: 1.4;
+    
 }
 
 /* Navigation */
-.nav-link {
-    padding: 0.8em;
-    color: black;
+.nav__link {
+    padding: var(--space-sm) ;
+    color: var(--color-primary);
 }
 
 /* Hero text */
 .hero h1 {
-    color: white;
+    color: var(--color-bg);
 }
 
 /* Avatar */
 .avatar {
     width: 80px;
     height: 80px;
-    background-color: hsl(30, 60%, 55%);
+    background-color: var(--color-accent);
     border-radius: 50%;
-    margin-bottom: 15px;
+    margin-bottom: var(--space-md);
 }
 
 /* Specials box */
 .specials {
     height: 120px;
-    border: 2px solid #8b5a2b;
+    border: 2px solid var(--color-primary);
     overflow: auto;
-    padding: 10px;
-    margin-top: 20px;
-    color: black;
-    background-color: #fff8ee;
+    padding: var(--space-sm);
+    margin-top: var(--space-md);
+    color: var(--color-text);
+    background-color: var(--color-bg);
 }

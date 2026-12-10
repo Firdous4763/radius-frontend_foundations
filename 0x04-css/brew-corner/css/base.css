@@ -1,36 +1,34 @@
 * { box-sizing: border-box; }
 body {
-  margin: 0;
-  padding: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
-  background-color: #f5f5f5;
-  color: #333;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0.3px;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+
 }
-.site-header {
-    background-color: #4b2e2b;
-    padding: 20px;
-    text-align: center;
+.header__title {
+   text-align: center;
+   font-size: 32px;
+   font-weight: 700;
+   line-height: 1.2;
+   letter-spacing: 1px;
 }
 
-.nav-link {
-    display: inline-block;
-    color: white;
+.nav__link {
+    text-transform: uppercase;
     text-decoration: none;
-    padding: 10px 20px;
 }
-#welcome {
-    text-align: center;
-    color: #6f4e37;
-    margin: 30px 0;
+
+
+.card {
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    background-color: var(--color-bg);
 }
-.menu-card {
-    background-color: white;
-    padding: 20px;
-    border: 2px solid #c49a6c;
-    margin: 20px;
-    border-radius: 8px;
-}
-.menu-card p {
-    color: #795548;
+.card p {
+    color: var(--color-text);
     font-size: 16px;
+    line-height: 1.6;
 }
