@@ -1,0 +1,97 @@
+/* 1. Universal selector */
+* {
+    box-sizing: border-box;
+}
+
+/* 2. Type selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Page container */
+.page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+.page__header {
+    background-color: #263746;
+    color: white;
+    padding: 20px;
+}
+
+/* Navigation */
+.nav {
+    margin-top: 15px;
+}
+
+.nav__link {
+    display: inline-block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+}
+
+/* 3. ID selector */
+#about {
+    background-color: #e8f1f8;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* Speakers */
+#speakers {
+    margin: 20px 0;
+}
+
+/* 4. Class selector */
+.card {
+    padding: 20px;
+    border: 1px solid #aaa;
+    margin: 15px 0;
+    background-color: white;
+    border-radius: 6px;
+}
+
+/* Descendant selector */
+.card p {
+    color: #666;
+}
+
+.card__title {
+    color: #263746;
+}
+
+/* Schedule */
+.schedule {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.schedule th,
+.schedule td {
+    border: 1px solid #aaa;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Sidebar and footer */
+.page__sidebar {
+    background-color: #e8f1f8;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.page__footer {
+    background-color: #263746;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
