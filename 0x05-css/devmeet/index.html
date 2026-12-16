@@ -4,7 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevMeet - Developer Conference</title>
-    <link rel="stylesheet" href="css/base.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+
 </head>
 <body>
 
@@ -21,7 +28,9 @@
         </header>
 
         <main class="page__main">
-
+<section class="hero">
+  <h1 class="hero__title">Welcome to DevMeet</h1>
+</section>
             <section id="about">
                 <h2>About DevMeet</h2>
                 <p>A community event for developers to learn, connect and share ideas.</p>
@@ -31,21 +40,27 @@
                 <h2>Our Speakers</h2>
 
                 <article class="card">
+                    <div class="card__avatar" aria-hidden="true"></div>
+                    
+
                     <h3 class="card__title">Alex Morgan</h3>
                     <p>Frontend developer passionate about modern web technologies.</p>
                 </article>
 
                 <article class="card">
+                    <div class="card__avatar" aria-hidden="true"></div>
                     <h3 class="card__title">Sarah Johnson</h3>
                     <p>Backend developer specializing in scalable applications.</p>
                 </article>
 
                 <article class="card">
+                    <div class="card__avatar" aria-hidden="true"></div>
                     <h3 class="card__title">David Kim</h3>
                     <p>UI/UX designer focused on accessible digital experiences.</p>
                 </article>
 
                 <article class="card">
+                    <div class="card__avatar" aria-hidden="true"></div>
                     <h3 class="card__title">Maya Chen</h3>
                     <p>Full-stack developer and open-source contributor.</p>
                 </article>
@@ -53,7 +68,7 @@
 
             <section id="schedule">
                 <h2>Event Schedule</h2>
-
+<div class="schedule__wrap">
                 <table class="schedule">
                     <caption>DevMeet Event Schedule</caption>
                     <thead>
@@ -76,6 +91,7 @@
                         </tr>
                     </tbody>
                 </table>
+                </div>
             </section>
 
         </main>

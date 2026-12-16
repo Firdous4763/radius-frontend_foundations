@@ -4,14 +4,17 @@
 }
 
 /* 2. Type selector */
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    color: #333;
-    margin: 0;
-    line-height: 1.6;
-}
 
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+}
 /* Page container */
 .page {
     max-width: 1100px;
@@ -40,11 +43,10 @@ body {
 
 /* 3. ID selector */
 #about {
-    background-color: #e8f1f8;
-    padding: 20px;
-    margin: 20px 0;
+    
+    padding: var(--space-lg);
+   
 }
-
 /* Speakers */
 #speakers {
     margin: 20px 0;
@@ -52,16 +54,14 @@ body {
 
 /* 4. Class selector */
 .card {
-    padding: 20px;
-    border: 1px solid #aaa;
-    margin: 15px 0;
-    background-color: white;
-    border-radius: 6px;
+  padding: var(--space-lg);
+  border: 1px solid rgb(180, 150, 120);
+  margin: var(--space-md) 0;
 }
-
 /* Descendant selector */
 .card p {
-    color: #666;
+    color: gray;
+    font-size: 1 em;
 }
 
 .card__title {
