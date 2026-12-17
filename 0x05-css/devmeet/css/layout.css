@@ -1,0 +1,60 @@
+/* Navigation Flexbox */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+/* Registration form Flexbox */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* Form buttons */
+.form__actions {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.form__actions .button {
+  flex: 1;
+}
+/* Page shell Grid */
+.page {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  grid-template-areas:
+    "header header"
+    "main sidebar"
+    "footer footer";
+  gap: var(--space-md);
+}
+
+.page__header {
+  grid-area: header;
+}
+
+.page__main {
+  grid-area: main;
+}
+
+.page__sidebar {
+  grid-area: sidebar;
+}
+
+.page__footer {
+  grid-area: footer;
+}
+/* Speaker cards with Grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.card--featured {
+  grid-column: span 2;
+}
