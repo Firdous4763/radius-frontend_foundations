@@ -23,12 +23,13 @@ body {
 }
 
 /* Header */
-.page__header {
-    background-color: #263746;
-    color: white;
-    padding: 20px;
-}
 
+.page__header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--color-bg);
+}
 /* Navigation */
 .nav {
     margin-top: 15px;
@@ -57,6 +58,7 @@ body {
   padding: var(--space-lg);
   border: 1px solid rgb(180, 150, 120);
   margin: var(--space-md) 0;
+  position: relative;
 }
 /* Descendant selector */
 .card p {

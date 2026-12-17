@@ -25,6 +25,7 @@
 
 /* Speaker cards */
 .card {
+    position: relative;
   background-color: white;
   border-radius: var(--radius-md);
   box-shadow: 0 4px 12px rgb(0, 0, 0, 0.12);
@@ -45,6 +46,23 @@
   margin-bottom: var(--space-sm);
 }
 
+.formlabel--required::after {
+  content: " *";
+  color: red;
+  font-weight: bold;
+}
+
+.card__badge {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  background-color: var(--color-accent);
+  color: var(--color-text);
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
 /* Schedule */
 .schedule-wrap {
   height: 200px;
@@ -77,6 +95,35 @@
   cursor: pointer;
 }
 
+
+
+/* Button hover */
 .button:hover {
   background-color: var(--color-accent);
+  transform: translateY(-2px);
+  cursor: pointer;
+}
+
+/* Visible keyboard focus */
+.navlink:focus-visible,
+.nav__link:focus-visible,
+.button:focus-visible,
+.form input:focus-visible,
+.form select:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Striped schedule rows */
+.schedule tbody tr:nth-child(even) {
+  background-color: var(--color-bg);
+}
+
+/* First schedule row bold */
+.schedule tbody tr:first-child {
+  font-weight: 700;
+}
+.hero__title ::before{
+    content: "”";
+    
 }
